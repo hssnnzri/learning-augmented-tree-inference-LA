@@ -99,8 +99,11 @@ These two datasets are included in `data/`:
 
 - **23-cell data**: from [Liu et al., Nature Communications 17, 8740 (2026)](https://doi.org/10.1038/s41467-026-75172-9).
   The simulated training data was generated with settings derived from this matrix.
-- **24-subline data**: sublines from [Gruen et al., bioRxiv (2023)](https://doi.org/10.1101/2023.04.03.535074); the
-  matrix is the one released in the [Partition-Function repository](https://github.com/algo-cancer/Partition-Function).
+- **24-subline data**: The sublines are from [Gruen et al. (bioRxiv, 2023)](https://doi.org/10.1101/2023.04.03.535074).
+  We use the genotype matrix released in the
+  [Partition-Function repository](https://github.com/algo-cancer/Partition-Function) as
+  `real_data_analysis/corrected_data/input_observed_genotype_matrix.tsv`, included in this repository as
+  `data/sublines24_input.tsv`.
 
 BibTeX entries are in [references.bib](references.bib).
 
